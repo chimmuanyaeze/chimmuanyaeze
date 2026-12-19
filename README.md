@@ -1,10 +1,10 @@
 - 👋 Hi, I’m @chimmuanyaeze
-- 👀 I’m interested in ...AI
-- 🌱 I’m currently learning ...PYTHON
-- 💞️ I’m looking to collaborate on ...Google project
+- 👀 I’m building ...AI_Solutions
+- 🌱 I’m love ...PYTHON
+- 💞️ I’m looking to collaborate on ...Google_projects
 - 📫 How to reach me ...chimmuanyaeze2019@gmail.com
 - 😄 Pronouns: ...HE/HIM/His
-- ⚡ Fun fact: ...I play football
+- ⚡ Fun fact: ...Give me an opportunity and I will deliver
 
 <!---
 chimmuanyaeze/chimmuanyaeze is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
